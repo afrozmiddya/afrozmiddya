@@ -1,6 +1,6 @@
 <div align="center">
   <a href="https://afrozmiddya.netlify.app/">
-    <img src="./assets/banner.svg" alt="Afroz Middya — Full-Stack SaaS Architect & AI Automation Engineer" width="100%" />
+    <img src="https://res.cloudinary.com/dz0xmodpo/image/upload/v1797140945/banner_cj0s4n.svg" alt="Afroz Middya — Full-Stack SaaS Architect & AI Automation Engineer" width="100%" />
   </a>
 
   <br />
@@ -20,14 +20,14 @@
 
 <br />
 
-**Founder @ [Pixoraa.ai](https://github.com/afrozmiddya/pixoraa.AI)** • **Full-Stack SaaS & AI Systems Developer** • **Smart India Hackathon (SIH) 2025 Grand Finalist**
+**Founder @ [Pixoraa.ai](https://pixoraa-ai.vercel.app/)** • **Full-Stack SaaS & AI Systems Developer** • **Smart India Hackathon (SIH) 2025 Grand Finalist**
 
 I architect and ship production B2B SaaS platforms, custom wholesale/enterprise ERPs, automated lead-generation pipelines, and applied AI/RAG workflows. Currently pursuing a BCA (2023–2027) at George College (MAKAUT) in Kolkata while building software systems that automate real business operations.
 
 <br />
 
 <div align="center">
-  <img src="./assets/architecture-pillars.svg" alt="Core Engineering Pillars: B2B SaaS & Custom ERPs, AI Agents & RAG Pipelines, Full-Stack Web Systems" width="100%" />
+  <img src="https://res.cloudinary.com/dz0xmodpo/image/upload/v1797140947/architecture-pillars_rwfcjh.svg" alt="Core Engineering Pillars: B2B SaaS & Custom ERPs, AI Agents & RAG Pipelines, Full-Stack Web Systems" width="100%" />
 </div>
 
 ---
@@ -87,7 +87,7 @@ I architect and ship production B2B SaaS platforms, custom wholesale/enterprise 
 | :--- | :--- |
 | **Frontend** | ![React](https://img.shields.io/badge/React-161B22?style=flat-square&logo=react&logoColor=38BDF8) ![TypeScript](https://img.shields.io/badge/TypeScript-161B22?style=flat-square&logo=typescript&logoColor=38BDF8) ![JavaScript](https://img.shields.io/badge/JavaScript_ES6+-161B22?style=flat-square&logo=javascript&logoColor=F7DF1E) ![Vite](https://img.shields.io/badge/Vite-161B22?style=flat-square&logo=vite&logoColor=646CFF) ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-161B22?style=flat-square&logo=tailwindcss&logoColor=38BDF8) ![HTML5](https://img.shields.io/badge/HTML5-161B22?style=flat-square&logo=html5&logoColor=E34F26) ![CSS3](https://img.shields.io/badge/CSS3-161B22?style=flat-square&logo=css3&logoColor=1572B6) |
 | **Backend & DB** | ![Node.js](https://img.shields.io/badge/Node.js-161B22?style=flat-square&logo=nodedotjs&logoColor=14B8A6) ![Express.js](https://img.shields.io/badge/Express.js-161B22?style=flat-square&logo=express&logoColor=E6EDF3) ![Python](https://img.shields.io/badge/Python-161B22?style=flat-square&logo=python&logoColor=38BDF8) ![Django](https://img.shields.io/badge/Django-161B22?style=flat-square&logo=django&logoColor=14B8A6) ![PHP](https://img.shields.io/badge/PHP-161B22?style=flat-square&logo=php&logoColor=777BB4) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-161B22?style=flat-square&logo=postgresql&logoColor=38BDF8) ![Supabase](https://img.shields.io/badge/Supabase-161B22?style=flat-square&logo=supabase&logoColor=14B8A6) ![MongoDB](https://img.shields.io/badge/MongoDB-161B22?style=flat-square&logo=mongodb&logoColor=14B8A6) ![MySQL](https://img.shields.io/badge/MySQL-161B22?style=flat-square&logo=mysql&logoColor=38BDF8) |
-| **AI / ML & Cloud** | ![AWS](https://img.shields.io/badge/AWS_(Bedrock_|_Lambda_|_DynamoDB_|_OpenSearch)-161B22?style=flat-square&logo=amazonwebservices&logoColor=FF9900) ![Pandas](https://img.shields.io/badge/Pandas-161B22?style=flat-square&logo=pandas&logoColor=E6EDF3) ![NumPy](https://img.shields.io/badge/NumPy-161B22?style=flat-square&logo=numpy&logoColor=38BDF8) ![Scikit-learn](https://img.shields.io/badge/Scikit--learn-161B22?style=flat-square&logo=scikitlearn&logoColor=F7931E) ![OpenCV](https://img.shields.io/badge/OpenCV-161B22?style=flat-square&logo=opencv&logoColor=14B8A6) ![Vercel](https://img.shields.io/badge/Vercel-161B22?style=flat-square&logo=vercel&logoColor=E6EDF3) ![Netlify](https://img.shields.io/badge/Netlify-161B22?style=flat-square&logo=netlify&logoColor=14B8A6) ![Git](https://img.shields.io/badge/Git-161B22?style=flat-square&logo=git&logoColor=F05032) |
+| **AI / ML & Cloud** | ![AWS](https://img.shields.io/badge/AWS_(Bedrock%2C_Lambda%2C_DynamoDB%2C_OpenSearch)-161B22?style=flat-square&logo=amazonwebservices&logoColor=FF9900) ![Pandas](https://img.shields.io/badge/Pandas-161B22?style=flat-square&logo=pandas&logoColor=E6EDF3) ![NumPy](https://img.shields.io/badge/NumPy-161B22?style=flat-square&logo=numpy&logoColor=38BDF8) ![Scikit-learn](https://img.shields.io/badge/Scikit--learn-161B22?style=flat-square&logo=scikitlearn&logoColor=F7931E) ![OpenCV](https://img.shields.io/badge/OpenCV-161B22?style=flat-square&logo=opencv&logoColor=14B8A6) ![Vercel](https://img.shields.io/badge/Vercel-161B22?style=flat-square&logo=vercel&logoColor=E6EDF3) ![Netlify](https://img.shields.io/badge/Netlify-161B22?style=flat-square&logo=netlify&logoColor=14B8A6) ![Git](https://img.shields.io/badge/Git-161B22?style=flat-square&logo=git&logoColor=F05032) |
 
 ---
 
